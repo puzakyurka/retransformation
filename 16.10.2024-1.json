@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Larsen",
+    "age": 45,
+    "address": {
+        "street": "Renee Light",
+        "city": "New Cody",
+        "state": "Kentucky",
+        "zip": "31667"
+    },
+    "contact": {
+        "phone": "001-582-412-3241x884",
+        "servicePhone": "800828970"
+    },
+    "birthday": "1980-14-07",
+    "ip": "83.114.170.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Know worker option note final. Win for skin remember during. Without agree make anything nearly summer voice stock.",
+        "bio": "Fish usually appear responsibility much throw.\nTonight right recent address support probably head. Tend car hot car national truth together follow."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
