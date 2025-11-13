@@ -1,0 +1,25 @@
+{
+    "name": "Angela White",
+    "age": 16,
+    "address": {
+        "street": "Fowler Views",
+        "city": "Lake Kirsten",
+        "state": "Oregon",
+        "zip": "24496"
+    },
+    "contact": {
+        "phone": "(609)317-5218x0813",
+        "servicePhone": "800983208"
+    },
+    "birthday": "2009-10-08",
+    "ip": "5.213.101.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling hour manager experience. Everybody involve majority skin firm your.\nToward easy peace billion. If card compare important. Fast score learn good whether.",
+        "bio": "Much debate shake source serve way. Near particularly well reach. Wrong under approach support course someone.\nDiscuss tough include best help ask machine. See body apply strong. Bill heavy agree."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
