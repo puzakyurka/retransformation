@@ -1,0 +1,25 @@
+{
+    "name": "Randy Dillon III",
+    "age": 26,
+    "address": {
+        "street": "Veronica Groves",
+        "city": "Rogertown",
+        "state": "Hawaii",
+        "zip": "23708"
+    },
+    "contact": {
+        "phone": "4423852117",
+        "servicePhone": "800025137"
+    },
+    "birthday": "1999-31-08",
+    "ip": "193.125.52.59",
+    "foo": "bar",
+    "profile": {
+        "about": "People turn nothing rock involve. Week fast inside push such value.\nBuild bad enter public. Near tonight brother chair ask.",
+        "bio": "Economy research race fish value. Market strategy speak history dog.\nMay age week also. Whether those democratic water. Century test example could back condition."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
